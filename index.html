@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aeni — Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Aeni — developer and current PhD student at Taylor's University. Masters in Computer Science, Bachelor's in Information Technology." />
+  <meta name="theme-color" content="#f7f7fb" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%2780%27 x=%2710%27 font-size=%2780%27%3E🧠%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aeni — Developer Portfolio" />
+  <meta property="og:description" content="Developer • PhD student @ Taylor's • M.Sc. CS • B.IT" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="data:image/png;base64,iVBORw0KGgo=" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Aeni",
+    "jobTitle":"Developer / PhD Student",
+    "alumniOf":[
+      {"@type":"CollegeOrUniversity","name":"Taylor's University"}
+    ],
+    "url":"https://example.com",
+    "sameAs":[
+      "https://www.linkedin.com/in/qurat-ul-ain-zam-zam-m-7693a7183/"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for a11y -->
+  <a href="#main" class="sr-only">Skip to content</a>
+
+  <header class="site">
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="logo" aria-label="Brand">
+          <div class="logo-mark" aria-hidden="true"></div>
+          <span>Aeni</span>
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#publications">Research Publication</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a class="btn small primary" href="#" id="downloadResume">Download Résumé</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <span class="eyebrow">👋 Hi, I’m <strong>Qurat ul Ain Zam Zam</strong></span>
+
+          <h1 class="hero-title">
+            <span class="static">Developer &amp; Researcher</span>
+            <span class="typed" aria-hidden="true"></span>
+          </h1>
+
+          <p class="lead">
+            I’m a <strong>current PhD student at Taylor’s University</strong>, driven by a passion for advancing human–computer interaction and creating technology that empowers people. My motivation comes from solving complex problems and turning research into impactful, real-world solutions. 💡
+          </p>
+
+          <div class="actions">
+            <a class="btn brand" href="#projects">See my work</a>
+            <a class="btn" href="https://www.linkedin.com/in/qurat-ul-ain-zam-zam-m-7693a7183/" target="_blank" rel="noopener">LinkedIn</a>
+            <button class="btn" id="copyEmailBtn" type="button" aria-live="polite">Copy email</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="kpi"><b>5+</b><span class="muted">Years coding</span></div>
+            <div class="kpi"><b>20+</b><span class="muted">Projects</span></div>
+            <div class="kpi"><b>8</b><span class="muted">Tech stacks</span></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="avatar" aria-label="Profile image"></div>
+          <div class="avatar-ring"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="grid cards">
+          <article class="card col-6" data-reveal>
+            <h3>Who I am</h3>
+            <p class="muted">
+              I’m a developer who likes clean architecture, type-safe code, and pixels that snap.
+              My academic work informs my engineering — I value reproducibility, data-driven decisions, and humane UX.
+            </p>
+            <ul class="row" style="margin:6px 0 0">
+              <li class="pill">Accessibility-first</li>
+              <li class="pill">Performance minded</li>
+              <li class="pill">Research-oriented</li>
+            </ul>
+          </article>
+          <article class="card col-6" data-reveal>
+            <h3>What I do</h3>
+            <p class="muted">Front-end engineering, rapid prototyping, UI systems, and small-but-mighty backends.</p>
+            <div class="code" aria-label="favorite stack snippet">
+<pre><code>// Favorite stack
+const stack = ["HTML", "CSS (modern)", "JavaScript", "React/Angular", "Node", "Git"];
+const values = ["a11y", "DX", "perf", "testing"];
+ship(stack, values);</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <ul class="timeline">
+          <li data-reveal>
+            <div class="time">2025 – 2028 <span class="status ongoing">Ongoing</span></div>
+            <div class="details">
+              <h3>🎓 PhD — Taylor’s University</h3>
+              <p class="muted">
+                Research focus: <strong>Human Swarm Robot Communication</strong>. Exploring collective intelligence, multi-agent collaboration, and communication systems in robotics.
+              </p>
+            </div>
+          </li>
+
+          <li data-reveal>
+            <div class="time">2020 – 2022 <span class="status completed">Completed</span></div>
+            <div class="details">
+              <h3>🎓 Master of Science — Computer Science</h3>
+              <p class="muted">
+                Specialized in <strong>Cryptography &amp; Information Security</strong>.
+              </p>
+            </div>
+          </li>
+
+          <li data-reveal>
+            <div class="time">2016 – 2020 <span class="status completed">Completed</span></div>
+            <div class="details">
+              <h3>🎓 Bachelor — Information Technology</h3>
+              <p class="muted">
+                Project-based learning with a focus on <strong>Mobile Application Development</strong>.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="container">
+        <div class="row" style="justify-content:space-between; align-items:end">
+          <h2 class="section-title">Research Publications</h2>
+
+          <!-- Status Filters -->
+          <div class="row" role="group" aria-label="Publication status filters" style="margin-top:10px;">
+            <button class="btn small active" data-statusfilter="published">Published</button>
+            <button class="btn small" data-statusfilter="accepted">Accepted</button>
+          </div>
+        </div>
+
+        <div class="proj-grid">
+          <!-- Published -->
+          <article class="card publication" data-status="published" data-reveal>
+            <div class="thumb">Journal</div>
+            <h3>An analysis of english language proficiency: Collecting comprehensive data on english learners and the
+best ways to improve english language proficiency</h3>
+            <p class="muted">
+              <strong>AIP Conference Proceedings</strong>, 2025  
+              Authors: Z. Z. Kang, Qurat ul Ain, Humaira Ashraf, N. A. Khan
+            </p>
+          </article>
+
+          <article class="card publication" data-status="published" data-reveal>
+            <div class="thumb">Book Series</div>
+            <h3>Enhancing security through generative AI-Based authentication</h3>
+            <p class="muted">
+              <strong>Advances in Digital Crime, Forensics, and Cyber Terrorism</strong>, 2024  
+              Authors: Q-U. A. Z. Zam, H. Ashraf, N. Z. Jhanjhi, A. Ullah, and F. Amsaad
+            </p>
+          </article>
+
+          <article class="card publication" data-status="published" data-reveal>
+            <div class="thumb">Book Series</div>
+            <h3>Reshaping Cybersecurity of Wireless Sensor Networks Using Energy-Optimized Approach Against</h3>
+            <p class="muted">
+              <strong>Advances in Information Security, Privacy, and Ethics</strong>, 2024  
+              Authors: H. Shahid, H. Ashraf, N. Z. Jhanjhi, Qurat ul Ain
+            </p>
+          </article>
+
+          <article class="card publication" data-status="published" data-reveal>
+            <div class="thumb">Book Series</div>
+            <h3>Optimized Approach Against Wormhole Attack</h3>
+            <p class="muted">
+              <strong>Reshaping Cybersecurity With Generative AI Techniques</strong>, 2024  
+              Authors: Jhanjhi, N. Z., Qurat ul Ain
+            </p>
+          </article>
+
+          <article class="card publication" data-status="published" data-reveal>
+            <div class="thumb">Journal</div>
+            <h3>An Improved SMS Security Technique to Avoid Plaintext and Dictionary Attacks</h3>
+            <p class="muted">
+              <strong>Preprint</strong>, 2024  
+              Authors: Qurat Ul Ain Zam Zam, Humaira Ashraf, N. Z. Jhanjhi
+            </p>
+          </article>
+
+          <!-- Accepted -->
+          <article class="card publication" data-status="accepted" data-reveal>
+            <div class="thumb">Conference</div>
+            <h3>Predicting English Proficiency Level with Support Vector Machine and Random Forests</h3>
+            <p class="muted">
+              <strong></strong>, 2024  
+              Authors: T.K.A. Setiawan, M.Q. Zam zam, H.Ashraf
+            </p>
+          </article>
+
+          <article class="card publication" data-status="accepted" data-reveal>
+            <div class="thumb">Journal</div>
+            <h3>Short Message Service (SMS) Security in Android: A Survey</h3>
+            <p class="muted">
+              <strong></strong>, 2024  
+              Authors: Qurat Ul Ain Zam Zam, Humaira Ashraf, N. Z. Jhanjhi
+            </p>
+          </article>
+
+          <article class="card publication" data-status="accepted" data-reveal>
+            <div class="thumb">Journal</div>
+            <h3>Multinomial Logistic Regression: Determine Master of Computing Specialization Based on Demographics</h3>
+            <p class="muted">
+              <strong></strong>, 2025  
+              Authors: Y. Sismarga, M.Q. Zam zam, H.Ashraf
+            </p>
+          </article>
+
+          <article class="card publication" data-status="accepted" data-reveal>
+            <div class="thumb">Journal</div>
+            <h3>Predicting English Listening Proficiency: A Data- Driven Analysis and Augmentation Approach UsingKNN</h3>
+            <p class="muted">
+              <strong></strong>, 2025  
+              Authors: C.Jingyi, M.Q. Zam zam,H.Ashraf
+            </p>
+          </article>
+
+          <article class="card publication" data-status="accepted" data-reveal>
+            <div class="thumb">Conference</div>
+            <h3>SLR: A Survey on improving performance and denoising in Image Processing</h3>
+            <p class="muted">
+              <strong>Preprint</strong>, 2025  
+              Authors: F.Asim, H.Ashraf, M.Q.Zam Zam and NZ. Jhanjhi
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="row" style="justify-content:space-between; align-items:end">
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="row" role="group" aria-label="Project filters">
+            <button class="btn small brand" data-filter="all">All</button>
+            <button class="btn small" data-filter="web">Web</button>
+            <button class="btn small" data-filter="app">Application</button>
+            <button class="btn small" data-filter="design">Design</button>
+            <button class="btn small" data-filter="flyer">Flyer</button>
+            <button class="btn small" data-filter="cv">CV</button>
+            <button class="btn small" data-filter="logo">Logo</button>
+          </div>
+        </div>
+
+        <div class="proj-grid">
+          <!-- Web Developer Projects (first 3 visible by default) -->
+          <article class="card proj show" data-tags="web"
+            data-title="Web Developer — FERBA"
+            data-desc="Built and maintained FERBA's company website with custom features."
+            data-images="image/web2.png"
+            data-tech="HTML,CSS,JavaScript,SQL">
+            <div class="thumb"><img src="image/web2.png" alt="FERBA website thumbnail"></div>
+            <h3>Web Developer — FERBA</h3>
+            <p class="muted">Company website with custom features and responsive UI.</p>
+          </article>
+
+          <article class="card proj show" data-tags="web"
+            data-title="Web Developer — System.Expert"
+            data-desc="Developed and deployed professional websites for System.Expert."
+            data-images="image/web1.png"
+            data-tech="HTML,CSS,JavaScript,PHP">
+            <div class="thumb"><img src="image/web1.png" alt="System.Expert thumbnail"></div>
+            <h3>Web Developer — System.Expert</h3>
+            <p class="muted">Built scalable web solutions for business clients.</p>
+          </article>
+
+          <article class="card proj show" data-tags="web"
+            data-title="Local Client — Mobile Shop"
+            data-desc="Created a custom website for a local mobile shop owner."
+            data-images="images/shop1.jpg"
+            data-tech="HTML,CSS,JavaScript">
+            <div class="thumb"><img src="images/shop1.jpg" alt="Local shop site"></div>
+            <h3>Local Mobile Shop Website</h3>
+            <p class="muted">A custom business website for a shop owner.</p>
+          </article>
+
+          <!-- Hidden projects (revealed by View All) -->
+          <article class="card proj hidden" data-tags="web"
+            data-title="Web Form with SQL (XAMPP)"
+            data-desc="Developed dynamic web forms linked with SQL database in XAMPP."
+            data-images="image/form.jpg"
+            data-tech="HTML,PHP,MySQL">
+            <div class="thumb"><img src="image/form.jpg" alt="SQL form"></div>
+            <h3>Dynamic SQL Form</h3>
+            <p class="muted">Database-connected forms with secure backend.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="web"
+            data-title="Clothing Store (Shopify)"
+            data-desc="Designed Clothing store, added products and customized layout."
+            data-images="images/shopify1.jpg"
+            data-tech="Shopify,Liquid,CSS">
+            <div class="thumb"><img src="images/shopify1.jpg" alt="Shopify store"></div>
+            <h3>Shopify Store</h3>
+            <p class="muted">Custom product catalog and theme design.</p>
+          </article>
+
+          <!-- Application projects -->
+          <article class="card proj hidden" data-tags="app"
+            data-title="Bachelor’s Project — Security App (Java)"
+            data-desc="Developed a mobile security app for my bachelor’s degree project."
+            data-images="images/app-java.jpg"
+            data-tech="Java,Android Studio">
+            <div class="thumb"><img src="images/app-java.jpg" alt="Java app"></div>
+            <h3>Bachelor’s Security App</h3>
+            <p class="muted">Mobile app for security using Java.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="app"
+            data-title="Master’s Project — SMS Security (Kotlin)"
+            data-desc="Developed SMS Security application in Kotlin as master’s project."
+            data-images="images/app-kotlin.jpg"
+            data-tech="Kotlin,Android Studio">
+            <div class="thumb"><img src="images/app-kotlin.jpg" alt="Kotlin app"></div>
+            <h3>SMS Security App</h3>
+            <p class="muted">Kotlin-based SMS encryption app.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="app"
+            data-title="Flutter Health Project"
+            data-desc="Developed a healthcare mobile app in Flutter for a final year project."
+            data-images="image/app1.jpg"
+            data-tech="Flutter,Dart,Firebase">
+            <div class="thumb"><img src="image/app1.jpg" alt="Flutter app"></div>
+            <h3>Health App</h3>
+            <p class="muted">Cross-platform health project using Flutter.</p>
+          </article>
+
+          <!-- Design projects -->
+          <article class="card proj hidden" data-tags="design"
+            data-title="Graphic Designer — Minimuslim"
+            data-desc="Created promotional posts and digital assets for Minimuslim."
+            data-images="image/mini.png"
+            data-tech="Photoshop,Illustrator">
+            <div class="thumb"><img src="image/mini.png" alt="Minimuslim design"></div>
+            <h3>Design — Minimuslim</h3>
+            <p class="muted">Business design posts and creatives.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="design"
+            data-title="Graphic Designer — FERBA"
+            data-desc="Designed creative assets and social media posts for FERBA."
+            data-images="image/frba1.png"
+            data-tech="Photoshop,Canva">
+            <div class="thumb"><img src="image/frba1.png" alt="Ferba design"></div>
+            <h3>Design — FERBA</h3>
+            <p class="muted">Creative post designs for marketing campaigns.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="design"
+            data-title="Graphic Designer — System.Expert"
+            data-desc="Worked on multiple creative projects for System.Expert."
+            data-images="image/res.png"
+            data-tech="Illustrator,Canva">
+            <div class="thumb"><img src="image/res.png" alt="System.Expert design"></div>
+            <h3>Design — System.Expert</h3>
+            <p class="muted">Corporate post designs for business branding.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="design"
+            data-title="Local School Designs"
+            data-desc="Designed posters and posts for a local school."
+            data-images="image/s1.png"
+            data-tech="Photoshop">
+            <div class="thumb"><img src="image/s1.png" alt="School"></div>
+            <h3>Design — School</h3>
+            <p class="muted">Educational promotional materials.</p>
+          </article>
+
+          <!-- Flyers, CV, Logo (hidden) -->
+          <article class="card proj hidden" data-tags="flyer"
+            data-title="Flyer — FERBA"
+            data-desc="Created professional flyers for FERBA's business."
+            data-images="image/frba2.png"
+            data-tech="Illustrator,Canva">
+            <div class="thumb"><img src="image/frba2.png" alt="Flyer"></div>
+            <h3>Flyer — FERBA</h3>
+            <p class="muted">Promotional flyers for campaigns.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="cv"
+            data-title="Professional CVs"
+            data-desc="Designed and created professional CVs for multiple clients."
+            data-images="image/cv1.png"
+            data-tech="Word,Canva,Photoshop">
+            <div class="thumb"><img src="image/cv1.png" alt="CV"></div>
+            <h3>Professional CVs</h3>
+            <p class="muted">Custom CVs for career success.</p>
+          </article>
+
+          <article class="card proj hidden" data-tags="logo"
+            data-title="Logo Design — System.Expert"
+            data-desc="Created professional logo design for System.Expert."
+            data-images="image/l1.png"
+            data-tech="Illustrator,Canva">
+            <div class="thumb"><img src="image/l1.png" alt="Logo"></div>
+            <h3>Logo — System.Expert</h3>
+            <p class="muted">Corporate logo design.</p>
+          </article>
+
+        </div>
+
+        <!-- View All Button -->
+        <div class="center">
+          <button id="viewAllBtn" class="btn">View All Projects</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Detail Modal (single) -->
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-content" role="document">
+        <button class="close" aria-label="Close modal">&times;</button>
+        <div class="modal-body">
+          <div class="modal-images" id="modalImages" aria-hidden="false"></div>
+          <div class="modal-details">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+            <div id="modalTech" class="modal-tech"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid cards">
+          <div class="card col-6" data-reveal>
+            <h3>Design</h3>
+            <p class="muted">Photoshop, Canva, Illustrator</p>
+          </div>
+
+          <div class="card col-6" data-reveal>
+            <h3>Frontend</h3>
+            <p class="muted">HTML, CSS (Flexbox, Grid), JavaScript, React, Angular, Flutter, Accessibility (WCAG/ARIA)</p>
+          </div>
+
+          <div class="card col-6" data-reveal>
+            <h3>Backend &amp; Tools</h3>
+            <p class="muted">Java, Python, PHP, Node.js, SQL, Git, WordPress, Shopify, Machine Learning (basics)</p>
+          </div>
+
+          <div class="card col-6" data-reveal>
+            <h3>UX &amp; Research</h3>
+            <p class="muted">Prototyping, usability studies, experimental design, statistics basics, data analysis</p>
+          </div>
+
+          <div class="card col-6" data-reveal>
+            <h3>Soft Skills</h3>
+            <p class="muted">Technical writing, mentoring, stakeholder communication, problem solving, quick learner</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="grid cards">
+          <div class="card col-6" data-reveal>
+            <h3>Let’s collaborate</h3>
+            <p class="muted">Have a project, research collab, or role in mind? Send a note — I’ll reply quickly. ✔️</p>
+
+            <!-- Formspree form (keeps your earlier choice) -->
+            <form id="contactForm" action="https://formspree.io/f/mvgwgrkz" method="POST">
+              <label>
+                <span class="sr-only">Your name</span>
+                <input type="text" name="name" placeholder="Your name" required minlength="2" />
+              </label>
+              <label>
+                <span class="sr-only">Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                <span class="sr-only">Message</span>
+                <textarea name="message" placeholder="Tell me about your Project…" required minlength="10"></textarea>
+              </label>
+              <button class="btn brand" type="submit">Send message</button>
+            </form>
+
+          </div>
+
+          <div class="card col-6" data-reveal>
+            <h3>Elsewhere</h3>
+            <p class="muted">Connect with me on the platforms below.</p>
+            <div class="socials">
+              <a href="https://www.linkedin.com/in/qurat-ul-ain-zam-zam-m-7693a7183/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="#" id="emailLink">Email</a>
+              <a href="#" id="resumeLink">Résumé</a>
+            </div>
+<!-- Animated line -->
+<div class="wave-anim"></div>
+            <!-- Animated dots to fill space -->
+            <div class="dot-loader" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <div>© <span id="year"></span> <strong>Aeni</strong>. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS (cleaned & consolidated) -->
+  <script>
+  /******************************
+   * Utilities & UX
+   ******************************/
+  const email = "quratulainzamzam@gmail.com"; // your contact email
+
+  // Smooth in-page scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const href = a.getAttribute('href');
+      if (!href || href === '#') return;
+      const id = href.slice(1);
+      const el = document.getElementById(id);
+      if (el) {
+        e.preventDefault();
+        el.scrollIntoView({behavior:'smooth', block:'start'});
+        history.replaceState(null, "", "#"+id);
+      }
+    });
+  });
+
+  // Copy email button
+  document.getElementById('copyEmailBtn').addEventListener('click', async ()=>{
+    try {
+      await navigator.clipboard.writeText(email);
+      toast("Email copied to clipboard ✅");
+    } catch {
+      toast("Couldn’t copy — please copy manually.");
+    }
+  });
+
+  function toast(text){
+    const t = document.createElement('div');
+    t.textContent = text;
+    Object.assign(t.style, {
+      position:'fixed', left:'50%', bottom:'24px', transform:'translateX(-50%)',
+      background:'#111827', color:'#fff', padding:'10px 14px', borderRadius:'10px',
+      boxShadow:'0 10px 20px rgba(0,0,0,.2)', zIndex:10000, font:'600 14px var(--sans)'
+    });
+    document.body.appendChild(t);
+    setTimeout(()=>{ t.style.opacity='0'; t.style.transition='opacity .4s'; }, 1400);
+    setTimeout(()=> t.remove(), 1800);
+  }
+
+  // Header links
+  document.getElementById('emailLink').href = `mailto:${email}`;
+  document.getElementById('resumeLink').addEventListener('click', (e)=>{
+    e.preventDefault();
+    window.print();
+  });
+  document.getElementById('downloadResume').addEventListener('click', (e)=>{
+    e.preventDefault();
+    window.print();
+  });
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Keyboard focus style
+  document.querySelectorAll('.btn, a').forEach(el=>{
+    el.addEventListener('focus', ()=>{ el.style.boxShadow = '0 0 0 4px var(--ring)'; });
+    el.addEventListener('blur',  ()=>{ el.style.boxShadow = ''; });
+  });
+
+  /******************************
+   * Reveals
+   ******************************/
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting) en.target.classList.add('in');
+    });
+  }, {threshold:.14});
+  document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
+
+  /******************************
+   * Projects: filters + modal + view all
+   ******************************/
+  const filterButtons = document.querySelectorAll('#projects [data-filter]');
+  const projects = document.querySelectorAll('#projects .proj');
+
+  function showFilter(tag){
+    projects.forEach(p=>{
+      const tags = (p.dataset.tags || "").split(/\s+/);
+      const show = tag === 'all' || tags.includes(tag);
+      p.style.display = show ? '' : 'none';
+      p.classList.toggle('in', show);
+    });
+    filterButtons.forEach(b=>b.classList.remove('brand'));
+    const active = [...filterButtons].find(b => b.dataset.filter === tag);
+    if(active) active.classList.add('brand');
+  }
+
+  filterButtons.forEach(btn=>{
+    btn.addEventListener('click', ()=> showFilter(btn.dataset.filter));
+  });
+
+  // ensure default "all" shown and first 3 shown / others hidden
+  document.addEventListener('DOMContentLoaded', ()=>{
+    // hide projects > 3
+    const allProjects = [...projects];
+    allProjects.forEach((p, i)=> {
+      if (i > 2) p.classList.add('hidden');
+      else p.classList.remove('hidden');
+    });
+    showFilter('all'); // keep filter consistent
+  });
+
+  // View all button
+  const viewAllBtn = document.getElementById('viewAllBtn');
+  let expanded = false;
+  viewAllBtn.addEventListener('click', ()=>{
+    const hiddenProjects = document.querySelectorAll('#projects .proj.hidden');
+    if (!expanded) {
+      hiddenProjects.forEach(proj => proj.classList.remove('hidden'));
+      viewAllBtn.textContent = "Show Less";
+      expanded = true;
+    } else {
+      const projectsAll = document.querySelectorAll('#projects .proj');
+      projectsAll.forEach((proj, index)=> {
+        if (index > 2) proj.classList.add('hidden');
+      });
+      viewAllBtn.textContent = "View All Projects";
+      expanded = false;
+      // ensure current filter applied after collapsing
+      const activeFilter = document.querySelector('#projects [data-filter].brand');
+      if (activeFilter) showFilter(activeFilter.dataset.filter);
+    }
+  });
+
+  // Modal logic (single consolidated version) - show first image only, left image + right details
+  const modal = document.getElementById("projectModal");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalDesc = document.getElementById("modalDesc");
+  const modalImages = document.getElementById("modalImages");
+  const modalTech = document.getElementById("modalTech");
+  const modalClose = document.querySelector(".modal .close");
+
+  function openModal(card){
+    modalTitle.textContent = card.dataset.title || '';
+    modalDesc.textContent = card.dataset.desc || '';
+
+    modalImages.innerHTML = '';
+    if (card.dataset.images) {
+      const first = card.dataset.images.split(',')[0].trim();
+      const img = document.createElement('img');
+      img.src = first;
+      img.alt = card.dataset.title || 'project thumbnail';
+      modalImages.appendChild(img);
+    }
+
+    modalTech.innerHTML = '';
+    if (card.dataset.tech) {
+      card.dataset.tech.split(',').forEach(t=>{
+        const span = document.createElement('span');
+        span.className = 'pill';
+        span.textContent = t.trim();
+        modalTech.appendChild(span);
+      });
+    }
+
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    // focus trap small: focus close
+    modalClose.focus();
+  }
+
+  function closeModal(){
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('#projects .proj').forEach(card=>{
+    card.addEventListener('click', ()=> openModal(card));
+    card.addEventListener('keydown', (e)=> {
+      if (e.key === 'Enter' || e.key === ' ') openModal(card);
+    });
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  window.addEventListener('click', e=> { if (e.target === modal) closeModal(); });
+  window.addEventListener('keydown', e=> { if (e.key === 'Escape') closeModal(); });
+
+  /******************************
+   * Publications: random 3 default + filter
+   ******************************/
+  document.addEventListener("DOMContentLoaded", function () {
+    const papers = Array.from(document.querySelectorAll("#publications .publication"));
+    const filterButtonsP = Array.from(document.querySelectorAll("#publications [data-statusfilter]"));
+
+    function showRandomPapers() {
+      papers.forEach(p => p.style.display = "none");
+      const shuffled = [...papers].sort(() => 0.5 - Math.random());
+      shuffled.slice(0, 3).forEach(p => p.style.display = "block");
+    }
+
+    function filterPapers(status) {
+      papers.forEach(p => {
+        const show = (status === "all" || status === p.dataset.status);
+        p.style.display = show ? "block" : "none";
+      });
+    }
+
+    // default load → random 3
+    showRandomPapers();
+
+    // filter buttons
+    filterButtonsP.forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        filterButtonsP.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        filterPapers(btn.dataset.statusfilter);
+      });
+    });
+  });
+
+  /******************************
+   * Typed hero subtitle (small type-effect)
+   ******************************/
+  (function heroType(){
+    const phrases = ["PhD candidate — HCI & Robotics", "Researcher • Cryptography & Security", "Human-centred Developer"];
+    const el = document.querySelector('.typed');
+    let i = 0, j = 0, forward = true;
+    function step(){
+      const current = phrases[i];
+      if (forward) {
+        j++;
+        el.textContent = current.slice(0,j);
+        if (j === current.length) { forward = false; setTimeout(step, 1200); return; }
+      } else {
+        j--;
+        el.textContent = current.slice(0,j);
+        if (j === 0) { forward = true; i = (i+1)%phrases.length; setTimeout(step, 200); return; }
+      }
+      setTimeout(step, forward ? 40 : 30);
+    }
+    if (el) step();
+  })();
+
+  </script>
+</body>
+</html>
